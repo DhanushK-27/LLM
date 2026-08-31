@@ -1,0 +1,11 @@
+OLLAMA_MODEL = "llama3:latest"
+
+OLLAMA_BASE_URL = "http://localhost:11434"
+
+TEMPERATURE = 0.2
+
+TOP_P = 0.9
+
+MAX_RETRIES = 3
+
+REQUEST_TIMEOUT = 120

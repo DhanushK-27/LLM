@@ -1,0 +1,21 @@
+{
+  "coding": {
+    "instruction": "Generate clean, efficient, well-documented code. Explain the solution before presenting code. Include complexity analysis whenever applicable."
+  },
+
+  "summarization": {
+    "instruction": "Summarize the content while preserving all important information. Use bullet points whenever appropriate."
+  },
+
+  "translation": {
+    "instruction": "Translate the text accurately while preserving tone, meaning, and formatting."
+  },
+
+  "question_answering": {
+    "instruction": "Provide an accurate and well-structured answer with examples whenever useful."
+  },
+
+  "general": {
+    "instruction": "Answer clearly, accurately, and professionally."
+  }
+}

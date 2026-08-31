@@ -1,0 +1,11 @@
+langgraph
+langchain
+langchain-community
+langchain-ollama
+streamlit
+pydantic
+sqlalchemy
+pandas
+plotly
+python-dotenv
+deepeval

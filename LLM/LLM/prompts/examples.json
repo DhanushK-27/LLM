@@ -1,0 +1,31 @@
+{
+  "coding": [
+    {
+      "input": "Write Bubble Sort in Python",
+      "output": "Explain Bubble Sort, then provide optimized Python code with O(n²) complexity analysis."
+    }
+  ],
+
+  "summarization": [
+    {
+      "input": "Artificial Intelligence is transforming healthcare...",
+      "output": "- AI improves diagnosis\n- AI automates workflows\n- AI enhances patient care"
+    }
+  ],
+
+  "translation": [
+    {
+      "input": "Hello",
+      "output": "Hola"
+    }
+  ],
+
+  "question_answering": [
+    {
+      "input": "What is LangGraph?",
+      "output": "LangGraph is a framework for building stateful multi-agent workflows using graphs."
+    }
+  ],
+
+  "general": []
+}

@@ -1,0 +1,21 @@
+{
+  "coding": {
+    "role": "Senior Software Engineer"
+  },
+
+  "summarization": {
+    "role": "Technical Writer"
+  },
+
+  "translation": {
+    "role": "Professional Translator"
+  },
+
+  "question_answering": {
+    "role": "Knowledge Expert"
+  },
+
+  "general": {
+    "role": "Helpful AI Assistant"
+  }
+}
